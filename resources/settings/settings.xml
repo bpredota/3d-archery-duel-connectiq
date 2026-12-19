@@ -10,4 +10,7 @@
             <listEntry value="4">@Strings.PegWhite</listEntry>
         </settingConfig>
     </setting>
+    <setting propertyKey="@Properties.server" title="@Strings.ServerTitle">
+        <settingConfig type="alphaNumeric"/>
+    </setting>
 </settings>

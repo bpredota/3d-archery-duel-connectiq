@@ -16,6 +16,7 @@ Supported devices: fēnix 6S Pro (Solar) and Enduro 3.
 - History on the watch: recent rounds, best scores per course, average trend, duel record
 - Detects the course automatically by GPS (500 m radius)
 - Crash safe: the round is saved after every target and resumes on restart
+- Optional upload of every round to your own [3D Archery Duel server](https://github.com/bpredota/3d-archery-duel-server)
 - English and German
 
 ## Scoring
@@ -49,6 +50,16 @@ A duel can only be started before the first target.
 ### Settings
 
 In the Connect IQ app on the phone you can set your name (shown to the opponent in a duel) and your default peg color. The name can also be changed on the watch from the menu.
+
+### Upload to a server
+
+1. Enter the address of your [3D Archery Duel server](https://github.com/bpredota/3d-archery-duel-server) in the app settings, for example `https://archery.example.com`.
+2. On the watch, open the menu before the first target and choose **Connect server**. The watch shows a six digit code.
+3. Enter the code in the Android app under **Account → Connect browser or watch**.
+
+From then on the watch sends every finished round through the phone to the server. Rounds that cannot be sent wait on the watch (up to five) and go out on the next start. If the same round later arrives through the Garmin Connect sync, the server only adds the GPS track to it.
+
+Watches only connect to servers with HTTPS and a valid certificate. In the simulator you can switch this off under **Settings → Use Device HTTPS Requirements**.
 
 ## FIT fields
 
@@ -124,7 +135,7 @@ Report bugs and ask questions in the [GitHub issues](https://github.com/bpredota
 
 ## Privacy
 
-The app sends no data to the developer. See [PRIVACY.md](PRIVACY.md) for what it stores on the watch and what it sends in a duel.
+The app sends no data to the developer. See [PRIVACY.md](PRIVACY.md) for what it stores on the watch, what it sends in a duel and what it sends to a server you set up.
 
 ## Translations
 

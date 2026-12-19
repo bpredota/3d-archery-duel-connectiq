@@ -28,7 +28,7 @@ SETTINGS
 Your name (shown to the opponent) and your default peg color.
 
 Languages: English and German.
-Free, no ads, no account, no internet access.
+Free, no ads, no account needed. Optional: send every round to your own 3D Archery Duel server.
 
 Privacy: https://github.com/bpredota/3d-archery-duel-connectiq/blob/main/PRIVACY.md
 Support: https://github.com/bpredota/3d-archery-duel-connectiq/issues
@@ -59,7 +59,7 @@ EINSTELLUNGEN
 Dein Name (sieht der Gegner) und deine Standard-Pflockfarbe.
 
 Sprachen: Deutsch und Englisch.
-Kostenlos, keine Werbung, kein Konto, kein Internetzugriff.
+Kostenlos, keine Werbung, kein Konto nötig. Optional: jede Runde an deinen eigenen 3D-Archery-Duel-Server senden.
 
 Datenschutz: https://github.com/bpredota/3d-archery-duel-connectiq/blob/main/PRIVACY.md
 Support: https://github.com/bpredota/3d-archery-duel-connectiq/issues

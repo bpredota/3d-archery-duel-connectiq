@@ -4,7 +4,7 @@ This notice covers the Connect IQ watch app "3D Archery Duel".
 
 ## Summary
 
-The developer does not receive, collect or store any of your data. The app has no internet access and no analytics.
+The developer does not receive, collect or store any of your data. The app has no analytics. It only uses the internet if you enter a server address in the app settings and connect the watch to that server.
 
 ## What the app processes on the watch
 
@@ -15,11 +15,12 @@ The developer does not receive, collect or store any of your data. The app has n
 ## Where the data goes
 
 - **Garmin Connect:** The round is saved as a normal Garmin activity with extra fields for the scores. Garmin syncs it to Garmin Connect like any other activity. The [Garmin privacy policy](https://www.garmin.com/privacy/) applies there.
-- **Duel:** During a duel the watch sends your name, the number of targets and your points to the other watch over ANT radio. This is a short-range broadcast without encryption. Watches nearby that listen on the same channel could receive it. Without a duel the app sends nothing.
+- **Duel:** During a duel the watch sends your name, the number of targets and your points to the other watch over ANT radio. This is a short-range broadcast without encryption. Watches nearby that listen on the same channel could receive it. Without a duel the app sends nothing over ANT.
+- **Your server (optional):** If you enter a server address and connect the watch, the watch sends every finished round to that server through the Garmin Connect app on your phone. A round contains the start time, the hits, points and peg colors, the peg positions and the duel result with the opponent's name. Whoever runs that server is responsible for the data there. Without a server address the app sends nothing over the internet.
 
 ## Deleting your data
 
-Delete the app from the watch to remove all data the app saved on the watch. Delete an activity in Garmin Connect to remove it there.
+Delete the app from the watch to remove all data the app saved on the watch. Delete an activity in Garmin Connect to remove it there. Rounds on your server are deleted on that server.
 
 ## Contact
 
@@ -33,7 +34,7 @@ Dieser Hinweis gilt für die Connect-IQ-Uhren-App „3D Archery Duel“.
 
 ## Zusammenfassung
 
-Der Entwickler erhält, sammelt und speichert keine deiner Daten. Die App hat keinen Internetzugriff und keine Analyse-Funktionen.
+Der Entwickler erhält, sammelt und speichert keine deiner Daten. Die App hat keine Analyse-Funktionen. Sie nutzt das Internet nur, wenn du in den App-Einstellungen eine Serveradresse einträgst und die Uhr mit diesem Server verbindest.
 
 ## Was die App auf der Uhr verarbeitet
 
@@ -44,11 +45,12 @@ Der Entwickler erhält, sammelt und speichert keine deiner Daten. Die App hat ke
 ## Wohin die Daten gehen
 
 - **Garmin Connect:** Die Runde wird als normale Garmin-Aktivität mit zusätzlichen Feldern für die Ergebnisse gespeichert. Garmin synchronisiert sie wie jede andere Aktivität mit Garmin Connect. Dort gilt die [Datenschutzerklärung von Garmin](https://www.garmin.com/de-AT/privacy/).
-- **Duell:** Während eines Duells sendet die Uhr deinen Namen, die Zahl der Ziele und deine Punkte per ANT-Funk an die andere Uhr. Das ist ein unverschlüsselter Funk mit kurzer Reichweite. Uhren in der Nähe, die auf demselben Kanal lauschen, könnten ihn empfangen. Ohne Duell sendet die App nichts.
+- **Duell:** Während eines Duells sendet die Uhr deinen Namen, die Zahl der Ziele und deine Punkte per ANT-Funk an die andere Uhr. Das ist ein unverschlüsselter Funk mit kurzer Reichweite. Uhren in der Nähe, die auf demselben Kanal lauschen, könnten ihn empfangen. Ohne Duell sendet die App nichts per ANT.
+- **Dein Server (optional):** Wenn du eine Serveradresse einträgst und die Uhr verbindest, sendet die Uhr jede beendete Runde über die Garmin-Connect-App am Handy an diesen Server. Eine Runde enthält die Startzeit, Treffer, Punkte und Pflockfarben, die Positionen der Pflöcke und das Duell-Ergebnis mit dem Namen des Gegners. Für die Daten dort ist verantwortlich, wer den Server betreibt. Ohne Serveradresse sendet die App nichts über das Internet.
 
 ## Daten löschen
 
-Wenn du die App von der Uhr löschst, sind alle Daten weg, die die App auf der Uhr gespeichert hat. Eine Aktivität in Garmin Connect löschst du dort.
+Wenn du die App von der Uhr löschst, sind alle Daten weg, die die App auf der Uhr gespeichert hat. Eine Aktivität in Garmin Connect löschst du dort. Runden auf deinem Server löschst du auf diesem Server.
 
 ## Kontakt
 

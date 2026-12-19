@@ -91,4 +91,11 @@
     <string id="UnitPoints">P</string>
     <string id="UnitCode">Code</string>
     <string id="UnitColor">Farbe</string>
+    <string id="ServerTitle">Serveradresse (https://…)</string>
+    <string id="ServerConnect">Server verbinden</string>
+    <string id="Connecting">Verbinde…</string>
+    <string id="PairHint">Code in der Handy-App unter Konto eingeben</string>
+    <string id="Connected">Verbunden</string>
+    <string id="NoServer">Serveradresse in den App-Einstellungen eintragen</string>
+    <string id="NetError">Fehler $1$</string>
 </strings>

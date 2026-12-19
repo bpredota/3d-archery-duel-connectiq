@@ -4,6 +4,7 @@ import Toybox.Graphics;
 import Toybox.Lang;
 import Toybox.Math;
 import Toybox.System;
+import Toybox.Time;
 import Toybox.WatchUi;
 
 class RoundDelegate extends WatchUi.BehaviorDelegate {
@@ -52,6 +53,9 @@ class RoundDelegate extends WatchUi.BehaviorDelegate {
             m.addItem(new WatchUi.MenuItem(tr(Rez.Strings.Name), myName(), :name, null));
         }
         m.addItem(new WatchUi.MenuItem(tr(Rez.Strings.History), null, :history, null));
+        if (_round.hits.size() == 0) {
+            m.addItem(new WatchUi.MenuItem(tr(Rez.Strings.ServerConnect), Storage.getValue("token") == null ? null : tr(Rez.Strings.Connected), :pair, null));
+        }
         m.addItem(new WatchUi.MenuItem(tr(Rez.Strings.Finish), null, :finish, null));
         m.addItem(new WatchUi.MenuItem(tr(Rez.Strings.Discard), null, :discard, null));
         WatchUi.pushView(m, new MenuDelegate(self, :main, 0), WatchUi.SLIDE_UP);
@@ -85,6 +89,8 @@ class RoundDelegate extends WatchUi.BehaviorDelegate {
         } else if (id == :history) {
             var v = new HistoryView();
             WatchUi.switchToView(v, new HistoryDelegate(v), WatchUi.SLIDE_LEFT);
+        } else if (id == :pair) {
+            WatchUi.switchToView(new PairView(), new WatchUi.BehaviorDelegate(), WatchUi.SLIDE_LEFT);
         } else if (id == :name) {
             WatchUi.switchToView(new WatchUi.TextPicker(myName()), new NameDelegate(), WatchUi.SLIDE_LEFT);
         } else if (id == :discard) {
@@ -135,6 +141,9 @@ class RoundDelegate extends WatchUi.BehaviorDelegate {
         }
         _rec.finish(_round, provisional);
         History.add(_round, provisional);
+        var up = uploader();
+        up.queue(_round, provisional);
+        up.flush();
         _round.clear();
         _round.done = true;
         buzz(true);
@@ -154,8 +163,10 @@ class RoundDelegate extends WatchUi.BehaviorDelegate {
         if (_round.course < 0) {
             _round.course = History.courseHere();
         }
+        _round.pegLoc = here();
         if (_rec.session == null) {
             _rec.start(_round);
+            _round.start = Time.now().value();
             _rec.setTotal(_round.total());
         } else {
             _rec.closeLap(_round, _round.hits.size() - 1);
@@ -169,6 +180,7 @@ class RoundDelegate extends WatchUi.BehaviorDelegate {
         if (index < 0) {
             _round.hits.add(code);
             _round.pegs.add(_round.pegColor);
+            _round.locs.add(_round.pegLoc);
             _round.pegSet = false;
             _round.pegColor = defaultPeg();
         } else {

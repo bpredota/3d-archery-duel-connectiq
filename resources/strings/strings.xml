@@ -91,4 +91,11 @@
     <string id="UnitPercent">%</string>
     <string id="UnitCount">x</string>
     <string id="UnitNone"> </string>
+    <string id="ServerTitle">Server address (https://…)</string>
+    <string id="ServerConnect">Connect server</string>
+    <string id="Connecting">Connecting…</string>
+    <string id="PairHint">Enter this code in the phone app under Account</string>
+    <string id="Connected">Connected</string>
+    <string id="NoServer">Set the server address in the app settings</string>
+    <string id="NetError">Error $1$</string>
 </strings>

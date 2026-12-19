@@ -23,6 +23,9 @@ class Round {
     var done as Boolean = false;
     var duel as Duel? = null;
     var course as Number = -1;
+    var locs as Array = [];
+    var pegLoc as Array<Double>? = null;
+    var start as Number = 0;
 
     function initialize(h as Array<Number>, p as Array<Number>) {
         hits = h;
@@ -60,7 +63,7 @@ class Round {
     }
 
     function save() as Void {
-        Storage.setValue("round", [hits, pegs, course]);
+        Storage.setValue("round", [hits, pegs, course, locs, start] as Array<Storage.ValueType>);
     }
 
     function clear() as Void {
