@@ -1,0 +1,17 @@
+<fitContributions>
+    <fitField id="0" displayInActivityLaps="true" sortOrder="0" precision="0" dataLabel="@Strings.FitTarget" unitLabel="@Strings.UnitNr"/>
+    <fitField id="1" displayInActivityLaps="true" sortOrder="1" precision="0" dataLabel="@Strings.FitPoints" unitLabel="@Strings.UnitPoints"/>
+    <fitField id="2" displayInActivityLaps="true" sortOrder="2" precision="0" dataLabel="@Strings.FitHit" unitLabel="@Strings.UnitCode"/>
+    <fitField id="3" displayInActivityLaps="true" sortOrder="3" precision="0" dataLabel="@Strings.FitPeg" unitLabel="@Strings.UnitColor"/>
+    <fitField id="4" displayInActivityLaps="true" sortOrder="4" precision="0" dataLabel="@Strings.FitSum" unitLabel="@Strings.UnitPoints"/>
+    <fitField id="5" displayInActivityLaps="true" sortOrder="5" precision="0" dataLabel="@Strings.FitOppSum" unitLabel="@Strings.UnitPoints"/>
+    <fitField id="6" displayInActivitySummary="true" sortOrder="6" precision="0" dataLabel="@Strings.FitTotal" unitLabel="@Strings.UnitPoints"/>
+    <fitField id="7" displayInActivitySummary="true" sortOrder="7" precision="1" dataLabel="@Strings.FitAvg" unitLabel="@Strings.UnitPoints"/>
+    <fitField id="8" displayInActivitySummary="true" sortOrder="8" precision="0" dataLabel="@Strings.FitKill" unitLabel="@Strings.UnitPercent"/>
+    <fitField id="9" displayInActivitySummary="true" sortOrder="9" precision="0" dataLabel="@Strings.FitFirst" unitLabel="@Strings.UnitPercent"/>
+    <fitField id="10" displayInActivitySummary="true" sortOrder="10" precision="0" dataLabel="@Strings.FitMisses" unitLabel="@Strings.UnitCount"/>
+    <fitField id="11" displayInActivitySummary="true" sortOrder="11" precision="0" dataLabel="@Strings.FitTargets" unitLabel="@Strings.UnitNr"/>
+    <fitField id="12" displayInActivitySummary="true" sortOrder="12" dataLabel="@Strings.FitResult" unitLabel="@Strings.UnitNone"/>
+    <fitField id="13" displayInActivitySummary="true" sortOrder="13" precision="0" dataLabel="@Strings.FitOppPoints" unitLabel="@Strings.UnitPoints"/>
+    <fitField id="14" displayInChart="true" sortOrder="14" precision="0" chartTitle="@Strings.FitCumulative" dataLabel="@Strings.FitCumulative" unitLabel="@Strings.UnitPoints" fillColor="#FF8C00"/>
+</fitContributions>

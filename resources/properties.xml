@@ -1,0 +1,4 @@
+<properties>
+    <property id="name" type="string"></property>
+    <property id="pegColor" type="number">2</property>
+</properties>

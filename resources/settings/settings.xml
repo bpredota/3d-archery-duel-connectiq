@@ -1,0 +1,13 @@
+<settings>
+    <setting propertyKey="@Properties.name" title="@Strings.NameTitle">
+        <settingConfig type="alphaNumeric" maxLength="12"/>
+    </setting>
+    <setting propertyKey="@Properties.pegColor" title="@Strings.PegColorTitle">
+        <settingConfig type="list">
+            <listEntry value="1">@Strings.PegRed</listEntry>
+            <listEntry value="2">@Strings.PegBlue</listEntry>
+            <listEntry value="3">@Strings.PegYellow</listEntry>
+            <listEntry value="4">@Strings.PegWhite</listEntry>
+        </settingConfig>
+    </setting>
+</settings>

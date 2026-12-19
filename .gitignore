@@ -1,0 +1,5 @@
+bin/
+*.prg
+developer_key*
+.playwright-mcp/
+dashboard.html
