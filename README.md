@@ -118,6 +118,14 @@ connectiq &
 monkeydo bin/test.prg fenix6spro -t
 ```
 
+## Support
+
+Report bugs and ask questions in the [GitHub issues](https://github.com/bpredota/3d-archery-duel-connectiq/issues). This is a hobby project, so answers may take a few days.
+
+## Privacy
+
+The app sends no data to the developer. See [PRIVACY.md](PRIVACY.md) for what it stores on the watch and what it sends in a duel.
+
 ## Translations
 
 English is the default (`resources/strings/strings.xml`). German is in `resources-deu/strings/strings.xml`. To add a language, create `resources-<ISO 639-2 code>/strings/strings.xml` with the same string ids, and add the language to `manifest.xml`.
